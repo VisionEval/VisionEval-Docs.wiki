@@ -34,7 +34,10 @@ User information -- Points users to latest ['Getting Started'](https://github.co
 
 [VE-State](https://github.com/VisionEval/VisionEval-Docs/tree/master/tutorials/ve-state/Main.md) - In VisionEval-Docs
 [VE-RSPM](https://github.com/VisionEval/VisionEval-Docs/blob/master/tutorials/verspm/Main.md) - In VisionEval-Docs
+  + Detailed 
 [VE-RPAT](https://github.com/VisionEval/VisionEval/wiki/VERPAT-Tutorial-Overview) - In Wiki
+
+
 
 ### Concept Primer
 
