@@ -8,6 +8,8 @@ The first stop for documentation is the wiki attached to the public release Visi
 
 https://github.com/VisionEval/VisionEval/wiki
 
++ Includes a [Documentation Plan](https://github.com/VisionEval/VisionEval/wiki/Documentation-Plan) developed in 2018
+
 ### VisionEval.org
 
 https://visioneval.org/
@@ -45,3 +47,5 @@ User information -- Points users to latest ['Getting Started'](https://github.co
 https://visioneval.org/book/
 
 [Editable in VisionEval-Docs](https://github.com/VisionEval/VisionEval-Docs/tree/master/concept_primer) - Clone the VisionEval-Docs repository
+
+## Meta-documentation
