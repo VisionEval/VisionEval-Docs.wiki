@@ -19,7 +19,7 @@ User information -- Points users to latest ['Getting Started'](https://github.co
 - VisionEval Public Release 
 - VisionEval-Dev
 - VisionEval-Docs
-  + 
+ 
 
 ### Google Docs
 
