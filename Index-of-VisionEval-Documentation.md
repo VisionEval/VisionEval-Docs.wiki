@@ -25,6 +25,7 @@ User information -- Points users to latest ['Getting Started'](https://github.co
 
 - Draft documents for VDOT, also used by SACOG and others.
 - E.g., [VERSPM File List for VDOT case study](https://docs.google.com/spreadsheets/d/17o5G5LHYIrDZmngX6orVPxAH4mBRjv86/edit?rtpof=true#gid=1123044029)
+- [VERSPM Input Preparation for VDOT case study](https://docs.google.com/document/d/17CcJ-7Ei8rJrp6T3n5oW6d4VyC-XteeP/edit?rtpof=true) - originally based on ARC documentation
 
 # By Type
 
